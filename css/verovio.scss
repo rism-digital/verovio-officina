@@ -329,6 +329,7 @@ $font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
 
         .vrv-keyboard-panel {
             display: flex;
+            flex-shrink: 0;
             width: 100%;
             min-width: 0;
             box-sizing: border-box;
@@ -1583,7 +1584,7 @@ $font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
 
         .vrv-field-set-panel {
             flex-direction: column;
-            overflow: scroll;
+            overflow: auto;
         }
     }
 

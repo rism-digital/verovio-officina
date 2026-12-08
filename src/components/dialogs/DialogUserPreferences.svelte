@@ -64,7 +64,7 @@
             <option value="combined">Combined</option>
         </select>
 
-        <div class="vrv-dialog-label">Record in-depth actions</div>
+        <div class="vrv-dialog-label">Record in-depth actions (dragging move, page navigation, etc.)</div>
         <input
             class="vrv-dialog-input"
             type="checkbox"
